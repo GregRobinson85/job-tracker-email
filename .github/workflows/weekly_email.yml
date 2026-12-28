@@ -1,8 +1,8 @@
 name: Weekly Action Items Email
 
 on:
-  schedule:
-    - cron: '0 1 * * 1'    # Every Sunday at 7:00 PM Mountain Time (01:00 UTC Monday)
+schedule:
+    - cron: '0 1 * * 0'    # Every Saturday at 7:00 PM Mountain Time (01:00 UTC Sunday)
   workflow_dispatch:        # Allows manual trigger from GitHub UI anytime
 
 jobs:
